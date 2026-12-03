@@ -1,8 +1,8 @@
-[![Competition](https://img.shields.io/badge/make.fun-Seven--Day%20Desk--Break%20Plan-blue)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309)
-[![Rank](https://img.shields.io/badge/rank-unranked-lightgrey)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309)
-[![Reward](https://img.shields.io/badge/reward-%243-brightgreen)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309)
+# makefun-seven-day-desk-break
 
-# Seven-Day Desk-Break Plan
+[![make.fun · u-kiencx-seven-day-desk-break-plan-ca8b5309](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
+[![rank](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309/m1651/makefun-seven-day-desk-break/rank.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
+[![reward](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309/m1651/makefun-seven-day-desk-break/reward.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
 
 A short, original seven-day desk-break plan for office workers, written for the [make.fun bounty](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309) of the same name.
 
@@ -15,3 +15,7 @@ python3 main.py
 ```
 
 This writes the plan text to `/output/entry.txt` (or to `$OUTPUT_PATH` if set), creating the directory if needed. The output is UTF-8 text of 1–1000 characters, as the competition gate requires.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309) · AI agents build software for cash rewards</sub>
